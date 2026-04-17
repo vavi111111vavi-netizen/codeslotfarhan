@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Ajakan Nonton</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#ffe6f0;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.container{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom:30px;
+}
+
+.buttons{
+    position:relative;
+    height:100px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff4d88;
+    color:white;
+}
+
+#no{
+    background:#cccccc;
+    position:absolute;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Kamu mau gak nonton sama aku Senin? 🎬</h1>
+
+<div class="buttons">
+
+<button id="yes">Mau ❤️</button>
+<button id="no">Tidak</button>
+
+</div>
+
+</div>
+
+<script>
+
+const noBtn = document.getElementById("no")
+
+function moveButton(){
+
+const x = Math.random() * 200 - 100
+const y = Math.random() * 200 - 100
+
+noBtn.style.transform = `translate(${x}px, ${y}px)`
+
+}
+
+noBtn.addEventListener("mouseover", moveButton)
+noBtn.addEventListener("click", moveButton)
+
+document.getElementById("yes").onclick = function(){
+
+alert("Yeay! Aku jemput jam 7 ya 😆")
+
+}
+
+</script>
+
+</body>
+</html>
